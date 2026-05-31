@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fahrrad Reparatur Manager</title>
+    <link rel="stylesheet" href="style.css">
+    <script type="module" defer src="app.js"></script>
+</head>
+
+<body>
+    <header>
+        <h1>Fahrrad Reparatur Manager</h1>
+    </header>
+
+    <main>
+        <section class="formular-section">
+            <h2>Neue Reparatur</h2>
+            <form id="aufnahme-formular">
+                <input id="kunde-input" type="text" placeholder="Kunde" required>
+
+                <select id="fahrrad-typ" required>
+                    <option value="" disabled selected>Fahrradtyp wählen...</option>
+                    <option>Mountainbike</option>
+                    <option>Citybike</option>
+                    <option>Rennrad</option>
+                    <option>E-Bike</option>
+                </select>
+
+                <select id="reparatur-typ" required>
+                    <option value="" disabled selected>Reparatur-Art wählen...</option>
+                    <option>Service</option>
+                    <option>Bremsen</option>
+                    <option>Reifen</option>
+                    <option>Kette</option>
+                    <option>Schaltung</option>
+                </select>
+
+                <div>
+                    <label for="completion-date">Abhol-Datum</label>
+                    <input id="completion-date" type="date" required>
+                </div>
+
+                <button id="add-order" type="button">Auftrag hinzufügen</button>
+            </form>
+        </section>
+
+        <div class="lists-container">
+            <section class="offen-section">
+                <h2>offene Aufträge</h2>
+                <ul id="todo-list">
+                </ul>
+            </section>
+
+            <section class="erledigt-section">
+                <h2>erledigte Aufträge</h2>
+                <ul id="todo-list-done">
+                </ul>
+            </section>
+        </div>
+    </main>
+</body>
+
+</html>
